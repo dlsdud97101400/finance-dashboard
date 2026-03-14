@@ -1,0 +1,28 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:github.com)",
+      "Bash(claude --version)",
+      "Bash(claude plugin:*)",
+      "Bash(claude plugins:*)",
+      "WebFetch(domain:deepwiki.com)",
+      "Bash(ls ~/.claude/plugins/marketplaces/claude-plugins-official/external_plugins/*/plugin_url.txt)",
+      "Bash(cat ~/.claude/plugins/marketplaces/claude-plugins-official/external_plugins/*/plugin_url.txt)",
+      "Bash(git clone:*)",
+      "Bash(mkdir -p .claude/commands)",
+      "Bash(cp ~/.config/superpowers/skills/commands/* .claude/commands/)",
+      "Bash(bash \"C:\\\\Users\\\\gusdu\\\\OneDrive\\\\바탕 화면\\\\Project_total\\\\1st_project_260314\\\\.claude\\\\skills\\\\brainstorming\\\\scripts\\\\start-server.sh\" --project-dir \"C:\\\\Users\\\\gusdu\\\\OneDrive\\\\바탕 화면\\\\Project_total\\\\1st_project_260314\")",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)",
+      "Read(//c/Users/gusdu/OneDrive/바탕 화면/Project_total/**)",
+      "Bash(npx create-next-app@latest temp-finance-app --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack)",
+      "Bash(npx create-next-app@latest temp-finance-app --typescript --tailwind --eslint --app --src-dir --import-alias \"@/*\" --use-npm --no-turbopack --no-experimental-app 2)",
+      "Bash(1:*)",
+      "Bash(cp -r temp-finance-app/* \"1st_project_260314/\")",
+      "Bash(cp temp-finance-app/.gitignore temp-finance-app/.eslintrc.json \"1st_project_260314/\")",
+      "Bash(cp -r temp-finance-app/.next \"1st_project_260314/\")",
+      "Bash(npx next:*)",
+      "Bash(npx shadcn@latest init -d)"
+    ]
+  }
+}
